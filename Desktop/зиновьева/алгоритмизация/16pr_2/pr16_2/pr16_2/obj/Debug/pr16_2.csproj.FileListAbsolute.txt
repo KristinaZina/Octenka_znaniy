@@ -1,0 +1,7 @@
+C:\Users\Admin\Desktop\зиновьева\алгоритмизация\16pr_2\pr16_2\pr16_2\bin\Debug\pr16_2.exe.config
+C:\Users\Admin\Desktop\зиновьева\алгоритмизация\16pr_2\pr16_2\pr16_2\bin\Debug\pr16_2.exe
+C:\Users\Admin\Desktop\зиновьева\алгоритмизация\16pr_2\pr16_2\pr16_2\bin\Debug\pr16_2.pdb
+C:\Users\Admin\Desktop\зиновьева\алгоритмизация\16pr_2\pr16_2\pr16_2\obj\Debug\pr16_2.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\зиновьева\алгоритмизация\16pr_2\pr16_2\pr16_2\obj\Debug\pr16_2.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\зиновьева\алгоритмизация\16pr_2\pr16_2\pr16_2\obj\Debug\pr16_2.exe
+C:\Users\Admin\Desktop\зиновьева\алгоритмизация\16pr_2\pr16_2\pr16_2\obj\Debug\pr16_2.pdb
